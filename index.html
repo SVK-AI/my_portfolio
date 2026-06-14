@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vishal Kumar S | AI & ML Engineer Portfolio</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body class="dark-mode">
+  
+  <!-- Ambient background glow elements -->
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+  <div class="ambient-glow glow-3"></div>
+
+  <!-- Custom Cursor -->
+  <div class="custom-cursor"></div>
+  <div class="custom-cursor-follower"></div>
+
+  <!-- Header & Navigation -->
+  <header class="header">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <span class="logo-accent">&lt;</span>Vishal<span class="logo-accent"> /&gt;</span>
+      </a>
+      
+      <nav class="nav-menu">
+        <a href="#about" class="nav-link active">About</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#contact" class="nav-link contact-btn-nav">Hire Me</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+          <i data-lucide="sun" class="sun-icon"></i>
+          <i data-lucide="moon" class="moon-icon"></i>
+        </button>
+        <button class="mobile-nav-toggle" aria-label="Open menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="hero-tag">
+            <span class="pulse-dot"></span>
+            Ready to Build Next-Gen AI Systems
+          </div>
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Vishal Kumar S</span>
+          </h1>
+          <h2 class="hero-subtitle">
+            AI &amp; Data Engineering Enthusiast
+          </h2>
+          <p class="hero-description">
+            Motivated AI and Data Engineering enthusiast with a strong foundation in Machine Learning, eager to build scalable data pipelines and intelligent systems that drive automation, efficiency, and data-driven decision-making.
+          </p>
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-primary">
+              Let's Connect <i data-lucide="arrow-right"></i>
+            </a>
+            <a href="#projects" class="btn btn-secondary">
+              View Work
+            </a>
+          </div>
+          <div class="hero-socials">
+            <a href="https://github.com/vishalkumar280" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub">
+              <svg class="social-svg-icon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+              </svg>
+            </a>
+            <a href="https://linkedin.com/in/vishal-kumar" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
+              <svg class="social-svg-icon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+              </svg>
+            </a>
+            <a href="mailto:svishalkumar2003@gmail.com" class="social-icon" aria-label="Email">
+              <svg class="social-svg-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
+        
+        <div class="hero-visual">
+          <div class="avatar-holder-glow"></div>
+          <div class="avatar-card-wrapper">
+            <div class="avatar-card">
+              <img id="hero-avatar-img" src="./assets/avatar.png" alt="Vishal Kumar S" class="hero-avatar">
+              <div class="avatar-badge badge-1">
+                <i data-lucide="cpu" class="badge-icon"></i>
+                <span>AI / ML</span>
+              </div>
+              <div class="avatar-badge badge-2">
+                <i data-lucide="database" class="badge-icon"></i>
+                <span>Data Eng</span>
+              </div>
+              <div class="avatar-badge badge-3">
+                <i data-lucide="message-square" class="badge-icon"></i>
+                <span>LLMs & RAG</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-down-indicator">
+        <span>Scroll Down</span>
+        <i data-lucide="chevron-down"></i>
+      </div>
+    </section>
+
+    <!-- About & Education Section -->
+    <section id="about" class="about-section section-padding">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">My Academic Background</h2>
+          <div class="header-line"></div>
+        </div>
+        
+        <div class="about-grid">
+          <div class="about-info-card glass-panel">
+            <div class="info-icon-wrapper">
+              <i data-lucide="graduation-cap" class="info-icon"></i>
+            </div>
+            <h3>Education</h3>
+            <h4 class="college-name">Sri Ramakrishna College of Engineering</h4>
+            <p class="degree">Bachelor of Technology in Artificial Intelligence and Data Science</p>
+            <div class="timeline-meta">
+              <span class="timeline-date"><i data-lucide="calendar"></i> 2021 – 2025</span>
+              <span class="timeline-grade"><i data-lucide="star"></i> CGPA – 7.59</span>
+            </div>
+            <p class="about-academic-desc">
+              During my B.Tech, I specialized in core AI principles, statistics, database design, and machine learning models. I gained solid practical exposure to data preparation and advanced model implementations, setting a strong base for my career in AI and Data Engineering.
+            </p>
+          </div>
+          
+          <div class="about-metrics glass-panel">
+            <h3>Areas of Interest</h3>
+            <div class="interests-container">
+              <div class="interest-badge">
+                <i data-lucide="brain-circuit"></i>
+                <span>Artificial Intelligence</span>
+              </div>
+              <div class="interest-badge">
+                <i data-lucide="git-branch"></i>
+                <span>Machine Learning</span>
+              </div>
+              <div class="interest-badge">
+                <i data-lucide="database"></i>
+                <span>Data Pipelines</span>
+              </div>
+              <div class="interest-badge">
+                <i data-lucide="message-square-code"></i>
+                <span>Natural Language Processing</span>
+              </div>
+            </div>
+            
+            <div class="metrics-quote">
+              <i class="quote-icon" data-lucide="quote"></i>
+              <p>I aim to translate complex algorithms into business value by building robust, automated pipelines and conversational agents that solve real-world problems.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience-section section-padding">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Career History</span>
+          <h2 class="section-title">Professional Experience</h2>
+          <div class="header-line"></div>
+        </div>
+
+        <div class="timeline">
+          <!-- Item 1 -->
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass-panel">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="role-title">Graduate Engineer Trainee</h3>
+                  <h4 class="company-name">LTIMindtree</h4>
+                </div>
+                <span class="timeline-period">Aug 2025</span>
+              </div>
+              <p class="project-tag-experience">Project: Analytics using BigQuery</p>
+              <ul class="timeline-bullets">
+                <li>Gathered and imported Mount Rainier climber and weather datasets from Google BigQuery public datasets for analysis.</li>
+                <li>Cleaned, transformed, and enriched data using Google DataPrep by creating reusable data preparation recipes.</li>
+                <li>Merged datasets and performed analytical queries using BigQuery to uncover trends and insights related to climbing conditions.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass-panel">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="role-title">AIML Engineer Intern</h3>
+                  <h4 class="company-name">DData Technologies</h4>
+                </div>
+                <span class="timeline-period">May 2025 – July 2025</span>
+              </div>
+              <p class="project-tag-experience">Project: Ticket Creation Chatbot</p>
+              <ul class="timeline-bullets">
+                <li>Worked on developing an intelligent ticket creation chatbot using Mistral 7B Instruct from Hugging Face to handle natural language conversations.</li>
+                <li>Designed and implemented a Retrieval-Augmented Generation (RAG) model to retrieve similar past tickets, enabling faster issue resolution through previously recorded solutions.</li>
+                <li>Integrated LLaVA for image and video analysis to extract insights, enhancing the system's contextual understanding.</li>
+                <li>Gained hands-on experience with Optical Character Recognition (OCR) and applied various machine learning techniques for automation.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass-panel">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="role-title">AIML Engineer Intern</h3>
+                  <h4 class="company-name">Appxcess Technologies</h4>
+                </div>
+                <span class="timeline-period">Jan 2025 – May 2025</span>
+              </div>
+              <p class="project-tag-experience">Project: MedAI</p>
+              <ul class="timeline-bullets">
+                <li>Developed an AI-powered medical invoice processing and analysis system.</li>
+                <li>Implemented Sentence Transformers for classification of CPT and ICD-10 medical codes.</li>
+                <li>Integrated Hugging Face's Mistral-7B to generate qualitative and pricing-related queries.</li>
+                <li>Enhanced efficiency in medical record analysis and identified billing discrepancies.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section section-padding">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Technical Toolbox</span>
+          <h2 class="section-title">Skills & Technologies</h2>
+          <div class="header-line"></div>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Languages -->
+          <div class="skill-category-card glass-panel">
+            <div class="category-header">
+              <i data-lucide="code-2" class="category-icon text-cyan"></i>
+              <h3>Programming Languages</h3>
+            </div>
+            <div class="skills-list">
+              <div class="skill-item">
+                <span class="skill-name">Python</span>
+                <div class="progress-bar-container">
+                  <div class="progress-bar" data-width="90%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">C</span>
+                <div class="progress-bar-container">
+                  <div class="progress-bar" data-width="70%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ML / AI -->
+          <div class="skill-category-card glass-panel">
+            <div class="category-header">
+              <i data-lucide="brain" class="category-icon text-purple"></i>
+              <h3>AI & Deep Learning</h3>
+            </div>
+            <div class="skills-list">
+              <div class="skill-item">
+                <span class="skill-name">Large Language Models (LLMs)</span>
+                <div class="progress-bar-container">
+                  <div class="progress-bar" data-width="85%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">RAG (Retrieval-Augmented Gen)</span>
+                <div class="progress-bar-container">
+                  <div class="progress-bar" data-width="85%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">Mistral 7B & LLaVA</span>
+                <div class="progress-bar-container">
+                  <div class="progress-bar" data-width="80%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">Sentence Transformers</span>
+                <div class="progress-bar-container">
+                  <div class="progress-bar" data-width="75%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tools & Cloud -->
+          <div class="skill-category-card glass-panel">
+            <div class="category-header">
+              <i data-lucide="cloud" class="category-icon text-pink"></i>
+              <h3>Data & Cloud Infrastructure</h3>
+            </div>
+            <div class="skills-list">
+              <div class="skill-item">
+                <span class="skill-name">Google BigQuery</span>
+                <div class="progress-bar-container">
+                  <div class="progress-bar" data-width="80%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">Google Cloud Platform (GCP)</span>
+                <div class="progress-bar-container">
+                  <div class="progress-bar" data-width="75%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">PySpark (basics)</span>
+                <div class="progress-bar-container">
+                  <div class="progress-bar" data-width="65%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">Hugging Face Ecosystem</span>
+                <div class="progress-bar-container">
+                  <div class="progress-bar" data-width="85%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section section-padding">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Showcase</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <div class="header-line"></div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <div class="project-card glass-panel">
+            <div class="project-img-wrapper">
+              <img src="./assets/project1.png" alt="AI Tool for Wikipedia Extraction" class="project-img">
+              <div class="project-tech-badges">
+                <span>Python</span>
+                <span>FAISS</span>
+                <span>BeautifulSoup</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <span class="project-date">Dec 2024</span>
+              <h3 class="project-title">AI Tool for Wikipedia Data Extraction</h3>
+              <p class="project-desc">
+                Developed a system to scrape and extract structured data from Wikipedia pages using BeautifulSoup. Stored extracted data in a vector database (FAISS) and generated responses to user queries based on semantic search.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/vishalkumar280" target="_blank" rel="noopener noreferrer" class="project-link">
+                  <i data-lucide="github"></i> Code
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project-card glass-panel">
+            <div class="project-img-wrapper">
+              <img src="./assets/project2.png" alt="Mechanic Assist Chatbot" class="project-img">
+              <div class="project-tech-badges">
+                <span>GPT</span>
+                <span>Stable Diffusion</span>
+                <span>Hugging Face</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <span class="project-date">Sept 2024</span>
+              <h3 class="project-title">Mechanic Assist Chatbot</h3>
+              <p class="project-desc">
+                Built a chatbot to assist novice mechanics with step-by-step automotive repair instructions in natural language. Integrated image generation (Stable Diffusion) to visually support each instruction, enhancing understanding and ease of repair.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/vishalkumar280" target="_blank" rel="noopener noreferrer" class="project-link">
+                  <i data-lucide="github"></i> Code
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="certifications-section section-padding">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Achievements</span>
+          <h2 class="section-title">Certifications</h2>
+          <div class="header-line"></div>
+        </div>
+
+        <div class="certs-grid">
+          <div class="cert-card glass-panel">
+            <div class="cert-icon-box bg-cyan">
+              <i data-lucide="award"></i>
+            </div>
+            <div class="cert-info">
+              <h3>Data Spark GCP Certification</h3>
+              <p class="issuer">Issued by LTIMindtree</p>
+            </div>
+          </div>
+
+          <div class="cert-card glass-panel">
+            <div class="cert-icon-box bg-purple">
+              <i data-lucide="award"></i>
+            </div>
+            <div class="cert-info">
+              <h3>Multimodal RAG</h3>
+              <p class="issuer">DeepLearning.AI</p>
+            </div>
+          </div>
+
+          <div class="cert-card glass-panel">
+            <div class="cert-icon-box bg-pink">
+              <i data-lucide="award"></i>
+            </div>
+            <div class="cert-info">
+              <h3>Building Neural Networks using Framework</h3>
+              <p class="issuer">Infosys Springboard</p>
+            </div>
+          </div>
+
+          <div class="cert-card glass-panel">
+            <div class="cert-icon-box bg-yellow">
+              <i data-lucide="award"></i>
+            </div>
+            <div class="cert-info">
+              <h3>How Transformer LLMs Work</h3>
+              <p class="issuer">DeepLearning.AI</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section section-padding">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Let's Connect</span>
+          <h2 class="section-title">Get In Touch</h2>
+          <div class="header-line"></div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-details glass-panel">
+            <h3>Contact Information</h3>
+            <p class="contact-pitch">Have a project in mind, or looking for an AI/ML enthusiast to join your team? Feel free to reach out!</p>
+            
+            <div class="contact-info-list">
+              <a href="mailto:svishalkumar2003@gmail.com" class="contact-item-link">
+                <div class="contact-icon-wrapper">
+                  <i data-lucide="mail"></i>
+                </div>
+                <div>
+                  <span>Email</span>
+                  <strong>svishalkumar2003@gmail.com</strong>
+                </div>
+              </a>
+
+              <a href="tel:+917904291662" class="contact-item-link">
+                <div class="contact-icon-wrapper">
+                  <i data-lucide="phone"></i>
+                </div>
+                <div>
+                  <span>Phone</span>
+                  <strong>+91 7904291662</strong>
+                </div>
+              </a>
+
+              <a href="https://linkedin.com/in/vishal-kumar" target="_blank" rel="noopener noreferrer" class="contact-item-link">
+                <div class="contact-icon-wrapper">
+                  <i data-lucide="linkedin"></i>
+                </div>
+                <div>
+                  <span>LinkedIn</span>
+                  <strong>linkedin.com/in/vishal-kumar</strong>
+                </div>
+              </a>
+
+              <a href="https://github.com/vishalkumar280" target="_blank" rel="noopener noreferrer" class="contact-item-link">
+                <div class="contact-icon-wrapper">
+                  <i data-lucide="github"></i>
+                </div>
+                <div>
+                  <span>GitHub</span>
+                  <strong>github.com/vishalkumar280</strong>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-form-wrapper glass-panel">
+            <h3>Send Me A Message</h3>
+            <form id="contact-form" class="contact-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Name</label>
+                  <input type="text" id="name" name="name" required placeholder="John Doe">
+                </div>
+                <div class="form-group">
+                  <label for="email">Email</label>
+                  <input type="email" id="email" name="email" required placeholder="john@example.com">
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" required placeholder="Collaboration Idea">
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" required rows="5" placeholder="Let's build something..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary form-submit-btn">
+                Send Message <i data-lucide="send"></i>
+              </button>
+            </form>
+            <div id="form-feedback" class="form-feedback-message"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <p>&copy; 2026 Vishal Kumar S. All rights reserved.</p>
+      <p>Built with ❤️ using HTML, CSS, & JS.</p>
+    </div>
+  </footer>
+
+  <!-- REACTIVE SCROLL AVATAR WIDGET -->
+  <div id="scroll-avatar-widget" class="scroll-avatar-widget state-idle">
+    <div class="avatar-speech-bubble">
+      <span class="speech-text">Hey there! I'm Vishal. Let's explore! 👋</span>
+    </div>
+    
+    <div class="avatar-interactive-svg">
+      <!-- Animated human SVG representing Vishal Kumar S (Navy Blazer, Short Beard, Dark Hair) -->
+      <svg viewBox="0 0 100 100" width="80" height="80" id="avatar-svg">
+        <!-- Shadow -->
+        <ellipse cx="50" cy="95" rx="20" ry="4" fill="rgba(0, 0, 0, 0.15)" />
+        
+        <!-- Lightbulb (Active in thinking state) -->
+        <g id="lightbulb" opacity="0" transform="translate(36, -5) scale(0.65)">
+          <path d="M 10 20 C 10 12, 22 12, 22 20 C 22 25, 18 27, 18 30 L 14 30 C 14 27, 10 25, 10 20 Z" fill="#eab308" stroke="#ffffff" stroke-width="1.5" />
+          <path d="M 13 32 L 19 32" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+          <path d="M 14 35 L 18 35" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+          <!-- Glow rays -->
+          <line x1="5" y1="20" x2="1" y2="20" stroke="#eab308" stroke-width="1.5" stroke-linecap="round" />
+          <line x1="27" y1="20" x2="31" y2="20" stroke="#eab308" stroke-width="1.5" stroke-linecap="round" />
+          <line x1="16" y1="9" x2="16" y2="5" stroke="#eab308" stroke-width="1.5" stroke-linecap="round" />
+          <line x1="8" y1="12" x2="5" y2="9" stroke="#eab308" stroke-width="1.5" stroke-linecap="round" />
+          <line x1="24" y1="12" x2="27" y2="9" stroke="#eab308" stroke-width="1.5" stroke-linecap="round" />
+        </g>
+        
+        <!-- Arms & Hands -->
+        <!-- Left Arm (Steady on body) -->
+        <path id="left-arm" d="M 33 72 C 26 72, 24 80, 24 88" stroke="#1e3a8a" stroke-width="4" stroke-linecap="round" fill="none" />
+        
+        <!-- Right Arm - Waving State -->
+        <g id="right-arm-wave">
+          <path d="M 67 72 Q 80 65, 84 50" stroke="#1e3a8a" stroke-width="4" stroke-linecap="round" fill="none" />
+          <circle cx="84" cy="48" r="3" fill="#ffd3b6" />
+        </g>
+
+        <!-- Right Arm - Pointing Down State -->
+        <g id="right-arm-down" opacity="0">
+          <path d="M 67 72 Q 78 78, 80 88" stroke="#1e3a8a" stroke-width="4" stroke-linecap="round" fill="none" />
+          <path d="M 80 88 L 80 93" stroke="#ffd3b6" stroke-width="3" stroke-linecap="round" />
+        </g>
+
+        <!-- Right Arm - Pointing Up State -->
+        <g id="right-arm-up" opacity="0">
+          <path d="M 67 72 Q 78 60, 80 44" stroke="#1e3a8a" stroke-width="4" stroke-linecap="round" fill="none" />
+          <path d="M 80 44 L 80 39" stroke="#ffd3b6" stroke-width="3" stroke-linecap="round" />
+        </g>
+
+        <!-- Right Arm - Thinking State (Hand on chin) -->
+        <g id="right-arm-thinking" opacity="0">
+          <path d="M 67 72 C 67 60, 58 58, 54 53" stroke="#1e3a8a" stroke-width="4" stroke-linecap="round" fill="none" />
+          <circle cx="53" cy="51" r="3.5" fill="#ffd3b6" />
+        </g>
+
+        <!-- Body - Navy Blazer & White Shirt -->
+        <path d="M 30 75 C 30 65, 70 65, 70 75 Z" fill="#1e3a8a" stroke="#2563eb" stroke-width="1.5" />
+        <path d="M 44 65 L 56 65 L 50 74 Z" fill="#ffffff" />
+        <line x1="50" y1="74" x2="50" y2="78" stroke="#cbd5e1" stroke-width="1" />
+        <path d="M 30 75 L 44 65 L 42 78 L 30 75 Z" fill="#1d4ed8" />
+        <path d="M 70 75 L 56 65 L 58 78 L 70 75 Z" fill="#1d4ed8" />
+
+        <!-- Neck -->
+        <rect x="45" y="58" width="10" height="10" rx="2" fill="#ffd3b6" stroke="#e2e8f0" stroke-width="0.5" />
+        
+        <!-- Face/Head -->
+        <rect x="34" y="26" width="32" height="34" rx="12" ry="12" fill="#ffd3b6" stroke="#475569" stroke-width="1" />
+        
+        <!-- Ears -->
+        <circle cx="33" cy="43" r="3" fill="#ffd3b6" />
+        <circle cx="67" cy="43" r="3" fill="#ffd3b6" />
+
+        <!-- Hair (Dark Brown / Black) -->
+        <path d="M 33 34 C 33 22, 67 22, 67 34 C 67 22, 33 22, 33 34" fill="#1e293b" />
+        <path d="M 32 32 C 32 20, 68 20, 68 32 C 60 26, 40 26, 32 32 Z" fill="#0f172a" />
+        <path d="M 46 26 Q 52 23 58 27 Q 52 25 46 26" fill="#0f172a" />
+
+        <!-- Beard & Mustache -->
+        <path d="M 34 38 L 34 48 C 34 58, 66 58, 66 48 L 66 38 C 66 44, 63 54, 50 56 C 37 54, 34 44, 34 38 Z" fill="#1e293b" opacity="0.9" />
+        <path d="M 43 47 Q 50 45 57 47 Q 50 49 43 47" fill="#1e293b" />
+
+        <!-- EYES -->
+        <g id="avatar-eyes">
+          <!-- Left Eye -->
+          <ellipse id="left-eye" cx="44" cy="38" rx="3.5" ry="3.5" fill="#ffffff" stroke="#475569" stroke-width="0.5" />
+          <circle id="left-eye-pupil" cx="44" cy="38" r="1.8" fill="#06b6d4" />
+          <circle cx="45" cy="37" r="0.6" fill="#ffffff" />
+          
+          <!-- Right Eye -->
+          <ellipse id="right-eye" cx="56" cy="38" rx="3.5" ry="3.5" fill="#ffffff" stroke="#475569" stroke-width="0.5" />
+          <circle id="right-eye-pupil" cx="56" cy="38" r="1.8" fill="#06b6d4" />
+          <circle cx="57" cy="37" r="0.6" fill="#ffffff" />
+        </g>
+
+        <!-- Eyebrows -->
+        <path d="M 39 33 Q 44 31 48 33" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round" fill="none" />
+        <path d="M 52 33 Q 56 31 61 33" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round" fill="none" />
+
+        <!-- MOUTH (Smiling default) -->
+        <path id="avatar-mouth" d="M 45 48 Q 50 51 55 48" stroke="#e11d48" stroke-width="1.8" fill="none" stroke-linecap="round" />
+      </svg>
+      
+      <!-- Direction Indicator Overlay -->
+      <div class="scroll-direction-indicator">
+        <i data-lucide="chevrons-down" class="direction-arrow-icon down-arrow"></i>
+        <i data-lucide="chevrons-up" class="direction-arrow-icon up-arrow"></i>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
